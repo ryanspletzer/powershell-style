@@ -1,0 +1,11 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor swap and backup files
+*.swp
+*~
+
+# Node tooling (markdownlint via npx)
+node_modules/
